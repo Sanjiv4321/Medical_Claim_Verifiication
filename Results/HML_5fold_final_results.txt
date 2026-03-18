@@ -1,0 +1,22 @@
+==========================================
+Classification Report (Class-wise + Overall)
+==========================================
+
+              precision    recall  f1-score   support
+
+           0      0.442     0.619     0.515       202
+           1      0.694     0.761     0.726       423
+           2      0.000     0.000     0.000       125
+
+    accuracy                          0.596       750
+   macro avg      0.379     0.460     0.414       750
+weighted avg      0.510     0.596     0.548       750
+
+
+Confusion Matrix
+
+[[125  75   2]
+ [100 322   1]
+ [ 58  67   0]]
+
+Overall Accuracy: 0.5960

@@ -1,0 +1,21 @@
+==========================================
+FINAL CROSS-VALIDATION REPORT
+==========================================
+
+              precision    recall  f1-score   support
+
+           0      0.477     0.416     0.444       202
+           1      0.703     0.749     0.725       423
+           2      0.211     0.208     0.210       125
+
+    accuracy                          0.569       750
+   macro avg      0.464     0.458     0.460       750
+weighted avg      0.560     0.569     0.564       750
+
+Confusion Matrix:
+
+[[ 84  69  49]
+ [ 58 317  48]
+ [ 34  65  26]]
+
+Overall Accuracy: 0.569

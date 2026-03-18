@@ -1,0 +1,21 @@
+python single_encoder_final_report.py > single_encoder_5fold_report.txt==========================================
+FINAL 5-FOLD CROSS-VALIDATION REPORT
+==========================================
+
+              precision    recall  f1-score   support
+
+           0      0.468     0.545     0.503       202
+           1      0.701     0.747     0.723       423
+           2      0.266     0.136     0.180       125
+
+    accuracy                          0.591       750
+   macro avg      0.478     0.476     0.469       750
+weighted avg      0.566     0.591     0.573       750
+
+Confusion Matrix
+
+[[110  69  23]
+ [ 83 316  24]
+ [ 42  66  17]]
+
+Overall Accuracy: 0.591
